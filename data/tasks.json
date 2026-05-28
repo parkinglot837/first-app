@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1",
+    "title": "Prepare sermon slide slides & outline",
+    "category": "church",
+    "status": "completed",
+    "dueDate": "2026-05-31",
+    "priority": "high",
+    "description": "Prepare the visual slides and script outline for the Sunday morning youth service.",
+    "createdAt": "2026-05-27T03:36:58.166Z",
+    "completedAt": "2026-05-28T03:40:41.166Z"
+  },
+  {
+    "id": "2",
+    "title": "Finish quarterly financial audit report",
+    "category": "work",
+    "status": "completed",
+    "dueDate": "2026-05-26",
+    "priority": "high",
+    "description": "Reconcile corporate travel accounts and deliver the final report to the VP of Finance.",
+    "createdAt": "2026-05-26T03:36:58.166Z",
+    "completedAt": "2026-05-28T01:36:58.166Z"
+  },
+  {
+    "id": "3",
+    "title": "Organize weekend board game night",
+    "category": "friends",
+    "status": "completed",
+    "dueDate": "2026-05-30",
+    "priority": "medium",
+    "description": "Message the group chat to confirm who is bringing snacks and set up the table for Settlers of Catan.",
+    "createdAt": "2026-05-28T03:36:58.166Z",
+    "completedAt": "2026-05-28T03:39:30.818Z"
+  },
+  {
+    "id": "4",
+    "title": "Cancel outdated gym subscription",
+    "category": "personal",
+    "status": "cancelled",
+    "dueDate": null,
+    "priority": "low",
+    "description": "Subscription was auto-renewing, decided to switch to home workouts and jogging in the park.",
+    "createdAt": "2026-05-23T03:36:58.166Z",
+    "cancelledAt": "2026-05-24T03:36:58.166Z"
+  },
+  {
+    "id": "5",
+    "title": "Buy fresh groceries & meal prep",
+    "category": "personal",
+    "status": "completed",
+    "dueDate": "",
+    "priority": "medium",
+    "description": "Pick up organic spinach, chicken breast, brown rice, and fresh fruits for the week ahead.",
+    "createdAt": "2026-05-28T03:36:58.166Z",
+    "completedAt": "2026-05-28T03:39:35.319Z"
+  },
+  {
+    "id": "1779939547781",
+    "title": "Take the girls to the mall",
+    "category": "personal",
+    "status": "up-next",
+    "dueDate": "2026-05-28",
+    "priority": "medium",
+    "description": "",
+    "createdAt": "2026-05-28T03:39:07.781Z"
+  },
+  {
+    "id": "1779939672398",
+    "title": "Plan trip to Europe",
+    "category": "personal",
+    "status": "up-next",
+    "dueDate": null,
+    "priority": "medium",
+    "description": "",
+    "createdAt": "2026-05-28T03:41:12.398Z"
+  },
+  {
+    "id": "1779939722267",
+    "title": "Buy a Mac Mini",
+    "category": "personal",
+    "status": "up-next",
+    "dueDate": "2026-06-19",
+    "priority": "high",
+    "description": "",
+    "createdAt": "2026-05-28T03:42:02.267Z"
+  },
+  {
+    "id": "1779939742441",
+    "title": "Install more LLMs",
+    "category": "work",
+    "status": "up-next",
+    "dueDate": "2026-05-29",
+    "priority": "medium",
+    "description": "",
+    "createdAt": "2026-05-28T03:42:22.441Z"
+  },
+  {
+    "id": "1779939754320",
+    "title": "Complete Perfect Pitch Video",
+    "category": "work",
+    "status": "up-next",
+    "dueDate": "2026-05-29",
+    "priority": "high",
+    "description": "",
+    "createdAt": "2026-05-28T03:42:34.320Z"
+  }
+]

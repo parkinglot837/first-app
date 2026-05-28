@@ -1,0 +1,12 @@
+{
+  "name": "todo-crud-app",
+  "version": "1.0.0",
+  "description": "A beautiful, premium 2-page CRUD task manager.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
